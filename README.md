@@ -4,6 +4,10 @@ Servicio del ecosistema Vigilante encargado de recibir, almacenar, indexar y ser
 
 Este servicio abstrae el almacenamiento físico, permitiendo servir URLs públicas consistentes para que sean consumidas por `Vigilante_UX`, sin acoplarse al sistema de archivos local de `Vigilante_Recognition`.
 
+## Manual de uso
+
+Para una guia operativa centrada en la subida y consulta de imagenes, revisar `MANUAL_USO_IMAGENES.md`.
+
 ## Arquitectura
 
 El servicio está construido con **FastAPI** y **SQLAlchemy** (con conexión a una base de datos MySQL compartida). Utiliza un patrón de repositorio y un patrón de proveedor de almacenamiento que actualmente guarda en el sistema de archivos local (`LocalStorageProvider`), pero que está diseñado para soportar futuros proveedores compatibles con S3.
